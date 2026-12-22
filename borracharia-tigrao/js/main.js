@@ -1,0 +1,1 @@
+document.querySelectorAll('.contact-form').forEach(form=>form.addEventListener('submit',e=>{if(form.action.includes('SEU_ENDPOINT')){e.preventDefault();alert('Configure o endpoint Formcarry deste projeto antes de publicar.')}}));
